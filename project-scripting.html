@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Details(project-scripting) — Tala Rabousheh</title>
+    <link rel="stylesheet" href="css/tailwind.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-900 py-6">
+    <div class="max-w-6xl mx-auto px-4 space-y-6">
+        <header class="flex flex-wrap justify-between items-center bg-white p-4 rounded-xl border border-gray-200 gap-4">
+            <div>
+                <img src="assets/images/logo.png" alt="Logo" width="120" height="40" class="w-32 block">
+            </div>       
+                <nav id="site-navigation" class="site-navigation md:ml-auto">
+                <ul class="flex flex-col md:flex-row flex-wrap items-center gap-4 text-gray-600 font-medium text-sm md:text-base">
+                    <li>
+                        <a href="index.html" class="hover:text-white-600 transition">Home</a>
+                    </li>
+                    <li>
+                        <details class="portfolio-dropdown">
+                            <summary class="cursor-pointer py-2 hover:text-purple-300">
+                                Portfolio <span aria-hidden="true"></span>
+                            </summary>
+                            <ul class="submenu">
+                                <li><a href="portfolio.html" class="hover:text-white-600 transition">Alle projecten</a></li>
+                                <li><a href="project-python.html" class="hover:text-white-600 transition">Python Project</a></li>
+                                <li><a href="project-scripting.html" class="text-White-600 font-bold border-b-2 border-white-600 pb-1">Scripting Project</a></li>
+                                <li><a href="project-datacom.html" class="hover:text-white-600 transition">Datacom Project</a></li>
+                                <li><a href="project-datalinksecurity.html" class="hover:text-white-600 transition">Data Link Security</a></li>
+                                <li><a href="project-R&S.html"class="hover:text-white-600 transition">Routing & Switching</a></li>
+                                <li><a href="project-pythonHeart.html" class="hover:text-white-600 transition">Python Hart</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <a href="contact.html" class="hover:text-white-600 transition">Contact</a>
+                    </li>
+                </ul>
+            </nav>    
+        </header>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <main class="md:col-span-2 space-y-6">
+                <div class="border border-gray-200 rounded-2xl overflow-hidden bg-white">
+                    <img src="assets/images/Scripting.png" alt="Project" width="800" height="450" class="w-full block">
+                </div>
+                <div class="bg-white border border-gray-200 p-6 rounded-2xl">
+                    <h1 class="text-2xl font-bold mb-3">Scripting Project:</h1>
+                    <p class="text-gray-600 text-sm leading-relaxed">
+                            ***Scripting Project - PowerShell*** <br>
+                            Voor dit project heb ik met PowerShell een geautomatiseerd systeembeheerscript ontwikkeld. Het doel was om verschillende taken binnen een Windows Server-omgeving te automatiseren, zodat systeembeheerders minder handmatig werk moeten uitvoeren. <br>
+                            Het script bevat verschillende functionaliteiten, zoals het aanmaken van gebruikers en Organizational Units (OU's), het instellen van rechten, het configureren van Active Directory, DNS, IP-adressen en netwerkverbindingen.
+                            <br>
+                            Daarnaast heb ik een interactief keuzemenu gemaakt waarmee de gebruiker bepaalde installaties en configuraties kan selecteren. Zo kan een gebruiker bijvoorbeeld kiezen voor de installatie van Windows 10, het hernoemen van een pc of het configureren van een IP-adres. Het script voert vervolgens automatisch de gekozen taken uit. <br>
+                            Met dit project heb ik mijn kennis van PowerShell, Windows Server, Active Directory, netwerkbeheer en automatisering verder ontwikkeld. Ik heb vooral geleerd hoe ik repetitieve systeembeheertaken kan omzetten in efficiënte en gebruiksvriendelijke scripts.
+                        </p>
+                </div>
+            </main>
+            <aside class="md:col-span-1 flex flex-col gap-4 rounded-2xl">
+                <section class="bg-white border border-gray-200 p-6 rounded-2xl">
+                    <h2 class="text-xl font-bold border-b border-gray-100 pb-2 mb-3">Details:</h2>
+                    <ul class="text-sm text-gray-600 space-y-2">
+                        <li><strong>School:</strong> AP Hogeschool</li>
+                        <li><strong>Datum:</strong> 2026</li>
+                        <li><strong>Tools:</strong> VSCode, VMWare(PowerShell)</li>
+                    </ul>
+                </section>
+                <div class="bg-white border border-gray-200 p-4 rounded-2xl">
+                    <div class="border border-gray-200 rounded-xl overflow-hidden bg-gray-50">
+                        <img src="assets/images/foto3.jpg" alt="project" width="400" height="300" class="w-full block">
+                    </div>
+                </div>
+
+            </aside>
+
+        </div>
+        <footer class="flex flex-col md:flex-row justify-between items-center border border-gray-200 py-4 bg-white px-4 rounded-xl text-xs text-gray-500 gap-2">
+            <p>&copy; 2026 Tala Rabousheh</p>
+            <p><a href="mailto:tala.rabousheh@student.ap.be" class="hover:underline">tala.rabousheh@student.ap.be</a></p>
+        </footer>
+    </div>
+</body>
+</html>
