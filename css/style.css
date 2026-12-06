@@ -1,12 +1,22 @@
-header, footer {
-    background-color: #282242 ;
+header,
+footer {
+    background-color: #282242;
+    color: white;
 }
 
 body {
     background-color: #9F7AC2;
 }
 
-aside{
-    background-color: #E2E8F0 ;
+html.dark body {
+    background-color: #111827;
+    color: #F9FAFB;
 }
+
+html.dark header,
+html.dark footer {
+    background-color: #17132B;
+    color: white;
+}
+
 
