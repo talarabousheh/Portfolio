@@ -4,106 +4,199 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home — Tala Rabousheh</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html {
+                color-scheme: light;
+            }
+
+            html.dark {
+                color-scheme: dark;
+            }
+        }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
 </head>
-<body class="bg-gray-50 text-gray-900 py-6">
-    <div class="max-w-6xl mx-auto px-4 space-y-6">
-        <header class="flex flex-wrap justify-between items-center bg-white p-4 rounded-xl border border-gray-200 gap-4">
-            <div>
-                <img src="assets/images/logo.png" alt="Logo" width="120" height="40" class="w-32 block">
-            </div>       
-            <nav>
-                <ul class="flex flex-col md:flex-row flex-wrap items-center gap-4 text-gray-600 font-medium text-sm md:text-base">
-                    <li><a href="index.html" class="text-White-600 font-bold border-b-2 border-white-600 pb-1">Home</a></li>
-                    <li><a href="portfolio.html" class="hover:text-white-600 transition">Portfolio</a></li>
-                    <li><a href="project.html" class="hover:text-white-600 transition">Project</a></li>
-                    <li><a href="contact.html" class="hover:text-white-600 transition">Contact</a></li>
+<body class="bg-gray-50 text-gray-900 dark:bg-gray-950 dark:text-gray-100">
+    <header class="border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 md:flex-row md:items-center md:justify-between">
+            <div class="flex items-center justify-between gap-4">
+                <a href="index.html">
+                    <img
+                        src="assets/images/logo.png"
+                        alt="Tala Rabousheh logo"
+                        width="120"
+                        height="40"
+                        class="w-32"
+                    >
+                </a>
+                <button
+                    type="button"
+                    id="modus-knop"
+                    aria-pressed="false"
+                    class="rounded-lg border border-gray-300 bg-gray-100 px-3 py-2 text-sm font-medium text-gray-900 hover:bg-gray-200 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-gray-700"
+                >
+                    Donkere modus
+                </button>
+            </div>
+            <nav aria-label="Hoofdmenu">
+                <ul class="flex flex-wrap items-center gap-6 text-sm font-medium">
+                    <li>
+                        <a
+                            href="index.html"
+                            aria-current="page"
+                            class="border-b-2 border-purple-600 pb-1 text-purple-700 dark:text-purple-300"
+                        >
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="portfolio.html"
+                            class="text-gray-700 transition hover:text-purple-700 dark:text-gray-300 dark:hover:text-purple-300"
+                        >
+                            Portfolio
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="contact.html"
+                            class="text-gray-700 transition hover:text-purple-700 dark:text-gray-300 dark:hover:text-purple-300"
+                        >
+                            Contact
+                        </a>
+                    </li>
                 </ul>
             </nav>
-        </header>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-start">
-            <main class="md:col-span-2 space-y-6">
-                <div class="border border-gray-200 rounded-2xl overflow-hidden bg-white">
-                    <img src="assets/images/foto1.jpg" alt="foto" width="800" height="450" class="w-full block">
-                </div>
-                <section class="bg-white border border-gray-200 p-6 rounded-2xl space-y-4">
-                    <h2 class="text-2xl font-bold border-b border-gray-100 pb-2">Over mij:</h2>
-                    <div class="w-32 h-32 mx-auto rounded-2xl overflow-hidden bg-gray-50">
-                        <img src="assets/images/tala.jpg" alt="foto" width="128" height="128" class="w-full h-full object-cover">
-                    </div>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Mijn naam is Tala en ik ben een gemotiveerde IT-student met een sterke passie voor cybersecurity. Mijn interesse in cybersecurity is ontstaan tijdens mijn eerdere opleiding, waarin ik kennis en ervaring heb opgedaan met verschillende aspecten van informatiebeveiliging. Deze ervaring heeft mijn interesse in het beveiligen van systemen, netwerken en gegevens alleen maar groter gemaakt.
-                        Momenteel volg ik de opleiding Systeem- en Netwerkbeheer (SNB). Tijdens deze opleiding verdiep ik mij verder in netwerken, servers, systeembeheer en IT-infrastructuur. Deze kennis zie ik als een belangrijke aanvulling op mijn achtergrond in cybersecurity. Een goed begrip van systemen en netwerken is namelijk essentieel om beveiligingsproblemen te kunnen herkennen, analyseren en voorkomen.
-                        Ik ben vooral geïnteresseerd in hoe organisaties hun IT-omgeving kunnen beschermen tegen beveiligingsrisico’s en cyberaanvallen. Ik vind het interessant om problemen te analyseren, oplossingen te zoeken en te begrijpen hoe verschillende systemen met elkaar communiceren. Daarbij werk ik graag nauwkeurig en stap voor stap. Mijn analytische en oplossingsgerichte manier van werken helpt mij om technische problemen beter te begrijpen en op te lossen.
-                        Mijn doel is om mij tijdens mijn verdere opleiding steeds verder te ontwikkelen binnen cybersecurity en uiteindelijk een job te vinden in deze sector. Ik wil mijn kennis van cybersecurity combineren met mijn vaardigheden in systeem- en netwerkbeheer om organisaties te helpen hun IT-omgeving veilig, stabiel en betrouwbaar te houden.
-                        Ik ben gemotiveerd om voortdurend bij te leren, nieuwe technologieën te ontdekken en mijn technische vaardigheden verder te ontwikkelen. Op lange termijn wil ik mij specialiseren in cybersecurity en bijdragen aan het beschermen van organisaties, systemen en gegevens tegen steeds veranderende digitale bedreigingen. Ik wil mij daarom blijven verdiepen in onderwerpen zoals netwerkbeveiliging, toegangsbeheer.
-                    </p>
-                </section>
-            </main>
-            <aside class="space-y-6 bg-transparent" style="background-color: transparent;">
-                <section class="bg-white border border-gray-200 p-6 rounded-2xl space-y-4 shadow-sm">
-                    <h2 class="text-2xl font-bold text-gray-900">My skills:</h2>
-                    <div class="flex flex-wrap gap-6 text-xs font-semibold text-gray-800">
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">CyberSecurity</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Networking</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Python</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">JavaScript/TypeScript</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Linux en Kali Linux</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Html en CSS</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Programming en IOT</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Cloud</span>
-                        <span class="bg-gray-100 text-black-900 px-3 py-1 rounded-full">Tools en Technologies</span>
-                        <span class="bg-gray-100 text-black-900s px-3 py-1 rounded-full">Systeem Administration</span>
-                    </div>
-                </section>
-                <section class="bg-white border border-gray-200 p-6 rounded-2xl space-y-4 shadow-sm">
-                    <h2 class="text-2xl font-bold text-gray-900">Mijn Projecten</h2>
-                    
-                    <div class="grid grid-cols-1 gap-6">
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Python Project</h3>
-                            <p class="text-gray-600 text-sm">Een slimme simulatie thuis...</p>
-                        </article>
-                        
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Scripting Project</h3>
-                            <p class="text-gray-600 text-sm">Windows 2025 en 11 istallatie...</p>
-                        </article>
-
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Datacom Project</h3>
-                            <p class="text-gray-600 text-sm">Webwiz project...</p>
-                        </article>
-
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Data Link Security</h3>
-                            <p class="text-gray-600 text-sm">Een Data Link Security...</p>  
-                        </article> 
-
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Routering and Switching Project</h3>
-                            <p class="text-gray-600 text-sm">TopDesign...</p>  
-                        </article> 
-
-                        <article class="bg-gray-50 border border-gray-200 p-4 rounded-xl">
-                            <h3 class="font-bold text-base mb-1 text-gray-900">Python hart</h3>
-                            <p class="text-gray-600 text-sm">Een mini project...</p>  
-                        </article> 
-                    </div>
-                   <div class="pt-2">
-                        <a href="portfolio.html" class="block w-full text-center bg-gray-50 hover:bg-blue-100 border border-gray-200 font-bold text-sm py-2.5 px-4 rounded-xl transition">
-                        Bekijk mijn projecten →
-                         </a>
-                    </div>
-                </section>
-            </aside>
         </div>
-        <footer class="flex flex-col md:flex-row justify-between items-center border border-gray-200 py-4 bg-white px-4 rounded-xl text-xs text-gray-500 gap-2">
-            <p>&copy; 2026 Tala Rabousheh</p>
-            <p><a href="mailto:tala.rabousheh@student.ap.be" class="hover:underline">tala.rabousheh@student.ap.be</a></p>
-        </footer>
-
-    </div>
+    </header>
+    <main class="mx-auto max-w-6xl space-y-10 px-4 py-10">
+        <section
+            class="grid grid-cols-1 items-center gap-8 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-800 dark:bg-gray-900 md:grid-cols-2 md:p-10"
+        >
+            <div class="space-y-5">
+                <p class="text-sm font-semibold uppercase tracking-widest text-purple-700 dark:text-purple-300">
+                    Welkom op mijn website
+                </p>
+                <h1 class="text-4xl font-bold tracking-tight text-gray-700 dark:text-gray-300">
+                    Over mij
+                </h1>
+                <p class="leading-relaxed text-gray-700 dark:text-gray-300">
+                    Mijn naam is Tala Rabousheh en ik ben een gemotiveerde
+                    IT-student met een sterke interesse in cybersecurity,
+                    networking en IT-infrastructuur.
+                </p>
+                <p class="leading-relaxed text-gray-700 dark:text-gray-300">
+                    Tijdens mijn eerdere studies maakte ik kennis met
+                    cybersecurity. Momenteel volg ik de opleiding
+                    Systeem- en Netwerkbeheer (SNB), waarin ik mijn kennis
+                    over netwerken, servers, systeembeheer en
+                    IT-infrastructuur verder ontwikkel.
+                </p>
+                <p class="leading-relaxed text-gray-700 dark:text-gray-300">
+                    Ik vind het interessant om technische problemen te
+                    analyseren, systemen te beveiligen en te ontdekken
+                    hoe verschillende netwerken met elkaar communiceren.
+                    Ik werk graag nauwkeurig en oplossingsgericht.
+                </p>
+                <p class="leading-relaxed text-gray-700 dark:text-gray-300">
+                    Mijn doel is om cybersecurity en netwerkbeheer
+                    te combineren in mijn toekomstige carrière.
+                    Ik wil mij verder ontwikkelen in netwerkbeveiliging,
+                    systeembeveiliging en het beschermen van digitale
+                    omgevingen.
+                </p>
+            </div>
+            <div class="flex justify-center">
+                <div class="overflow-hidden rounded-2xl border border-gray-200 shadow-lg dark:border-gray-700">
+                    <img
+                        src="assets/images/tala.jpg"
+                        alt="Portretfoto van Tala Rabousheh"
+                        width="600"
+                        height="750"
+                        class="h-auto w-full max-w-sm object-cover"
+                    >
+                </div>
+            </div>
+        </section>
+        <section class="space-y-5">
+            <div class="overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-800">
+                <img
+                    src="assets/images/foto1.jpg"
+                    alt="Afbeelding over cybersecurity en netwerkbeveiliging"
+                    width="1200"
+                    height="600"
+                    class="h-64 w-full object-cover md:h-96"
+                    loading="lazy"
+                >
+            </div>
+        </section>
+        <section
+            class="space-y-6 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-800 dark:bg-gray-900 md:p-8"
+        >
+            <div class="space-y-2">
+                <p class="text-sm font-semibold uppercase tracking-widest text-purple-700 dark:text-purple-300">
+                    My technical knowledge
+                </p>
+                <h2 class="text-3xl font-bold text-gray-700 dark:text-gray-300">
+                    Mijn Skills
+                </h2>
+                <p class="text-gray-700 dark:text-gray-300">
+                    Technologieën en onderwerpen waarin ik ervaring
+                    opbouw tijdens mijn studies en projecten.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-3">
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    CyberSecurity
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Networking
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Python
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    JavaScript / TypeScript
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Linux / Kali Linux
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    HTML / CSS
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Programming / IoT
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Cloud
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    Tools & Technologies
+                </span>
+                <span class="rounded-full bg-purple-100 px-4 py-2 text-sm font-semibold text-purple-900 dark:bg-purple-950 dark:text-purple-200">
+                    System Administration
+                </span>
+            </div>
+        </section>
+    </main>
+    <footer class="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+        <div class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-3 px-4 py-6 text-sm text-gray-600 dark:text-gray-400 md:flex-row">
+            <p>
+                &copy; 2026 Tala Rabousheh.
+            </p>
+            <a
+                href="mailto:tala.rabousheh@student.ap.be"
+                class="transition hover:text-purple-700 dark:hover:text-purple-300"
+            >
+                tala.rabousheh@student.ap.be
+            </a>
+        </div>
+    </footer>
 </body>
 </html>
+
