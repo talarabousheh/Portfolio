@@ -4,126 +4,321 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio — Tala Rabousheh</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <style type="text/tailwindcss">
+        @custom-variant dark (&:where(.dark, .dark *));
+        @layer base {
+            html {
+                color-scheme: light;
+            }
+
+            html.dark {
+                color-scheme: dark;
+            }
+        }
+    </style>
+    <script defer src="js/dark-mode.js"></script>
 </head>
-<body class="bg-gray-50 text-gray-900 py-6">
-    <div class="max-w-6xl mx-auto px-4 space-y-6">
-        <header class="flex flex-col md:flex-row justify-between items-center bg-white p-4 rounded-xl border border-gray-200 gap-4">
-            <div>
-                <img src="assets/images/logo.png" alt="Logo" width="120" height="40" class="w-32 block">
-            </div>         
-            <nav>
-                <ul class="flex flex-col md:flex-row flex-wrap items-center gap-4 text-gray-600 font-medium text-sm md:text-base">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="portfolio.html" class="text-white-600 font-bold border-b-2 border-white-600 pb-1">Portfolio</a></li>
-                    <li><a href="project.html">Project</a></li>
-                    <li><a href="contact.html">Contact</a></li>
+<body class="min-h-screen bg-gray-50 font-sans text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100">
+    <header class="border-b border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+        <div class="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-4 md:flex-row md:items-center md:justify-between">
+            <div class="flex items-center justify-between gap-4">
+                <a href="index.html">
+                    <img
+                        src="assets/images/logo.png"
+                        alt="Logo van Tala Rabousheh"
+                        width="120"
+                        height="40"
+                        class="block w-32"
+                    >
+                </a>
+                <button
+                    type="button"
+                    id="modus-knop"
+                    class="rounded-lg border border-gray-300 px-3 py-2 text-sm font-medium hover:bg-gray-100 dark:border-gray-700 dark:hover:bg-gray-800"
+                >
+                    Donkere modus
+                </button>
+            </div>
+            <nav aria-label="Hoofdnavigatie">
+                <ul class="flex flex-wrap items-center gap-6 text-sm font-medium">
+                    <li>
+                        <a
+                            href="index.html"
+                            class="text-gray-700 transition hover:text-purple-700 dark:text-gray-300 dark:hover:text-purple-400"
+                        >
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <details class="relative">
+                            <summary class="cursor-pointer list-none text-purple-700 transition hover:text-purple-900 dark:text-purple-400 dark:hover:text-purple-300">
+                                Portfolio <span aria-hidden="true">▾</span>
+                            </summary>
+                            <ul class="absolute left-0 top-full z-20 mt-2 w-56 space-y-1 rounded-xl border border-gray-200 bg-white p-3 shadow-lg dark:border-gray-700 dark:bg-gray-900">
+                                <li>
+                                    <a
+                                        href="portfolio.html"
+                                        aria-current="page"
+                                        class="block rounded-lg bg-purple-50 px-3 py-2 font-semibold text-purple-700 dark:bg-gray-800 dark:text-purple-400"
+                                    >
+                                        Alle projecten
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="project-python.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Python Project
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="project-scripting.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Scripting Project
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="project-datacom.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Datacom Project
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="project-datalinksecurity.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Data Link Security
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="project-R&S.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Routing & Switching
+                                    </a>
+                                </li>
+
+                                <li>
+                                    <a href="project-pythonHeart.html" class="block rounded-lg px-3 py-2 hover:bg-gray-100 dark:hover:bg-gray-800">
+                                        Python Hart
+                                    </a>
+                                </li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li>
+                        <a
+                            href="contact.html"
+                            class="text-gray-700 transition hover:text-purple-700 dark:text-gray-300 dark:hover:text-purple-400"
+                        >
+                            Contact
+                        </a>
+                    </li>
                 </ul>
             </nav>
-        </header>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <main class="md:col-span-2 bg-white border border-gray-200 p-6 rounded-2xl space-y-6">
-                <div class="border-b border-gray-100 pb-3">
-                    <h1 class="text-3xl font-bold text-gray-900">Mijn projecten</h1>
-                    <p class="text-gray-600 text-sm mt-1">Een overzicht van mijn projecten binnen cybersecurity, netwerken en systeembeheer.</p>
-                </div>
-                
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Python
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Python Project</h2>
-                                <p class="text-gray-600 text-sm">Een slimme simulatie thuis met sensoren en automatisering.</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Scripting
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Scripting Project</h2>
-                                <p class="text-gray-600 text-sm">Geautomatiseerde Windows Server 2025 en Windows 11 installatie.</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Datacom
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Datacom Project</h2>
-                                <p class="text-gray-600 text-sm">Ontwerp en infrastructuur van een bedrijfsnetwerk (Webwiz).</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Security
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Data Link Security</h2>
-                                <p class="text-gray-600 text-sm">Een beveiligde modem en mobiele app die de wifi en data van particulieren en bedrijven beschermen.</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Netwerken
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Routing & Switching</h2>
-                                <p class="text-gray-600 text-sm">Configuratie van VLANs, routing en redundantie (TopDesign).</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-                    <article class="bg-gray-50 border border-gray-200 rounded-2xl p-4 flex flex-row lg:flex-col gap-4 items-center">
-                        <div class="w-24 h-24 lg:w-full aspect-square bg-white border border-gray-200 rounded-xl flex items-center justify-center text-gray-400 shrink-0 text-xs font-semibold">
-                            Python
-                        </div>
-                        <div class="flex-1 w-full flex flex-col justify-between text-left lg:text-center space-y-2">
-                            <div>
-                                <h2 class="font-bold text-base mb-1 text-gray-900">Python Hart</h2>
-                                <p class="text-gray-600 text-sm">Een creatief mini-project geprogrammeerd in Python.</p>
-                            </div>
-                            <a href="project.html" class="block text-xs font-bold text-gray-900 hover:underline pt-1">Bekijk project →</a>
-                        </div>
-                    </article>
-                </div>
-            </main>
-            <aside class="bg-white border border-gray-200 p-6 rounded-2xl flex flex-col justify-between gap-6">
-                <div class="w-full space-y-3">
-                    <h2 class="text-2xl font-bold border-b border-gray-100 pb-2 text-gray-900">Info</h2>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Tijdens mijn opleiding Systeem- en Netwerkbeheer en mijn vooropleiding in cybersecurity heb ik gewerkt aan verschillende praktijkgerichte projecten.
-                    </p>
-                    <p class="text-gray-600 text-sm leading-relaxed">
-                        Van het opzetten en beveiligen van netwerken tot automatisering met Python en scripting: elk project helpt mij om systemen veiliger en betrouwbaarder te maken.
-                    </p>
-                </div>
-                <div class="w-full space-y-4">
-                    <div class="w-full border border-gray-200 rounded-xl overflow-hidden bg-gray-50">
-                        <img src="assets/images/foto2.jpg" alt="foto" width="400" height="225" class="w-full block">
-            </aside>
         </div>
-        <footer class="flex flex-col md:flex-row justify-between items-center border border-gray-200 py-4 bg-white px-4 rounded-xl text-xs text-gray-500 gap-2">
-            <p>&copy; 2026 Tala Rabousheh</p>
-            <p><a href="mailto:tala.rabousheh@student.ap.be" class="hover:underline">tala.rabousheh@student.ap.be</a></p>
-        </footer>
-    </div>
+    </header>
+    <section class="mx-auto max-w-6xl px-4 py-10">
+        <h1 class="mb-3 text-3xl font-bold md:text-4xl">
+            Mijn projecten
+        </h1>
+
+        <p class="max-w-2xl text-gray-600 dark:text-gray-400">
+            Een overzicht van mijn projecten binnen cybersecurity,
+            netwerken en systeembeheer.
+        </p>
+    </section>
+    <main class="mx-auto grid max-w-6xl grid-cols-1 gap-6 px-4 pb-12 md:grid-cols-3">
+        <section class="space-y-6 rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900 md:col-span-2">
+            <div class="grid grid-cols gap-6 md:grid-cols-2 lg:grid-cols-3">
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/Python.png"
+                        alt="Python slimme woning simulatie"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            Python . VsCode
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Python Project
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Een slimme woning simulatie met sensoren,
+                            automatisering en verschillende toepassingen.
+                        </p>
+                        <a href="project-python.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/Scripting.png"
+                        alt="PowerShell scripting project"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            PowerShell . VsCode
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Scripting Project
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Automatisering van Windows Server 2025 en Windows 11
+                            met PowerShell-scripts en een interactief menu.
+                        </p>
+                        <a href="project-scripting.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/Datacom.png"
+                        alt="Bedrijfsnetwerk WebWiz"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            Netwerking . cisco
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Datacom Project
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Ontwerp en configuratie van een bedrijfsnetwerk
+                            voor WebWiz.
+                        </p>
+                        <a href="project-datacom.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/DataLinkSecurity.png"
+                        alt="Data Link Security project"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            Applicatie
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Data Link Security
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Een beveiligde modem en mobiele app die wifi
+                            en data van particulieren en bedrijven beschermen.
+                        </p>
+                        <a href="project-datalinksecurity.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/R&S.png"
+                        alt="Routing en switching netwerkconfiguratie"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            Netwerking · Cisco
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Routing & Switching
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Configuratie van VLAN's, routing en redundantie
+                            binnen het TopDesign-netwerk.
+                        </p>
+                        <a href="project-R&S.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+                <article class="group overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800">
+                    <img
+                        src="assets/images/Hart.png"
+                        alt="Python Hart programmeerproject"
+                        width="600"
+                        height="350"
+                        loading="lazy"
+                        class="aspect-video w-full object-cover"
+                    >
+                    <div class="space-y-3 p-5">
+                        <p class="text-xs font-semibold uppercase tracking-wider text-purple-700 dark:text-purple-400">
+                            Python · VsCode
+                        </p>
+                        <h3 class="text-xl font-bold">
+                            Python Hart
+                        </h3>
+                        <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                            Een creatief mini-project waarbij ik met Python
+                            een hartvormig ontwerp programmeerde.
+                        </p>
+                        <a href="project-pythonHeart.html" class="inline-block pt-2 text-sm font-bold text-purple-700 hover:underline dark:text-purple-400">
+                            Bekijk project →
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <aside class="flex flex-col gap-6 rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900">
+            <div class="space-y-4">
+                <h2 class="border-b border-gray-100 pb-3 text-2xl font-bold dark:border-gray-800">
+                    Over mijn projecten
+                </h2>
+                <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                    Tijdens mijn opleiding Systeem- en Netwerkbeheer en mijn
+                    vooropleiding in cybersecurity heb ik gewerkt aan verschillende
+                    praktijkgerichte projecten.
+                </p>
+                <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+                    Van het opzetten en beveiligen van netwerken tot automatisering
+                    met Python en scripting: elk project helpt mij om systemen
+                    veiliger en betrouwbaarder te maken.
+                </p>
+            </div>
+            <div class="overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700">
+                <img
+                    src="assets/images/foto2.jpg"
+                    alt="Afbeelding bij mijn portfolio"
+                    width="400"
+                    height="225"
+                    loading="lazy"
+                    class="block w-full object-cover"
+                >
+            </div>
+
+        </aside>
+    </main>
+    <footer class="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
+        <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-gray-600 dark:text-gray-400 md:flex-row md:items-center md:justify-between">
+            <p>
+                &copy; 2026 Tala Rabousheh.
+            </p>
+            <a
+                href="mailto:tala.rabousheh@student.ap.be"
+                class="hover:text-purple-700 hover:underline dark:hover:text-purple-400"
+            >
+                tala.rabousheh@student.ap.be
+            </a>
+        </div>
+    </footer>
 </body>
 </html>
