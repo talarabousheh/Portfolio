@@ -1,0 +1,44 @@
+[
+  {
+    "titel": "Python Project",
+    "samenvatting": "Een slimme simulatie thuis met sensoren en automatisering.",
+    "afbeelding": "assets/images/Python.png",
+    "alt": "Python project met sensoren en automatisering",
+    "link": "project-python.html"
+  },
+  {
+    "titel": "Scripting Project",
+    "samenvatting": "Geautomatiseerde Windows Server 2025 en Windows 11 installatie.",
+    "afbeelding": "assets/images/scripting.png",
+    "alt": "Scripting project voor Windows Server en Windows 11",
+    "link": "project-scripting.html"
+  },
+  {
+    "titel": "Datacom Project",
+    "samenvatting": "Ontwerp en infrastructuur van een bedrijfsnetwerk (WebWiz).",
+    "afbeelding": "assets/images/datacom.png",
+    "alt": "Datacom project met een bedrijfsnetwerk",
+    "link": "project-datacom.html"
+  },
+  {
+    "titel": "Data Link Security",
+    "samenvatting": "Een beveiligde modem en mobiele app die de wifi en data van particulieren en bedrijven beschermen.",
+    "afbeelding": "assets/images/DataLinkSecurity.png",
+    "alt": "Data Link Security project over netwerkbeveiliging",
+    "link": "project-data-link-security.html"
+  },
+  {
+    "titel": "Routing & Switching",
+    "samenvatting": "Configuratie van VLANs, routing en redundantie (TopDesign).",
+    "afbeelding": "assets/images/R&S.png",
+    "alt": "Routing en switching met VLANs en netwerkapparatuur",
+    "link": "project-routing-switching.html"
+  },
+  {
+    "titel": "Python Hart",
+    "samenvatting": "Een creatief mini-project geprogrammeerd in Python.",
+    "afbeelding": "assets/images/Hart.png",
+    "alt": "Creatief Python-project met een hart",
+    "link": "project-python-hart.html"
+  }
+]
