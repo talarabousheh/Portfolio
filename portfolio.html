@@ -4,9 +4,36 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Portfolio — Tala Rabousheh</title>
+    <meta
+      name="description"
+      content="Bekijk de IT-projecten van Tala Rabousheh op het gebied van cybersecurity, Python, scripting, datacom, routing en switching."
+    />
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Portfolio — Tala Rabousheh" />
+    <meta property="og:title" content="Portfolio — Tala Rabousheh">
+    <meta property="og:description" content="Bekijk mijn projecten rond cybersecurity, Python, scripting, datacom, routing en switching.">
+    <meta property="og:url" content="https://raboushehtala-portfolio.netlify.app/portfolio.html">
+    <meta property="og:image" content="https://raboushehtala-portfolio.netlify.app/assets/images/delen-1200x630.jpg">
+    <meta property="og:image:alt" content="Tala Rabousheh — Portfolio van een IT-studente">
+    <meta name="twitter:card" content="summary_large_image">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="canonical"
+      href="https://raboushehtala-portfolio.netlify.app/portfolio.html"
+    />
     <link rel="stylesheet" href="css/tailwind.css" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/input.css" />
+    <link rel="stylesheet" href="assets/fonts/font.css" />
+    <link
+      rel="icon"
+      href="assets/icon/favicon-32x32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="icon" href="assets/icon/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon/apple-touch-icon.png" />
 
     <style type="text/tailwindcss">
       @custom-variant dark (&:where(.dark, .dark *));
@@ -22,6 +49,8 @@
       }
     </style>
     <script defer src="js/dark-mode.js"></script>
+    <script src="js/portfolio.js"></script>
+    <script src="js/menu.js"></script>
   </head>
   <body
     class="min-h-screen bg-gray-50 font-sans text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100"
@@ -114,7 +143,7 @@
               <li>
                 <details class="relative">
                   <summary
-                    class="cursor-pointer list-none rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 md:bg-white"
+                    class="cursor-pointer list-none rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-600 md:bg-white"
                   >
                     Portfolio
                     <span aria-hidden="true">▾</span>
@@ -158,6 +187,7 @@
                     <li>
                       <a
                         href="project-datalinksecurity.html"
+                        alt="Illustratie van het Data Link Security-project"
                         class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
                       >
                         Data Link Security
@@ -196,7 +226,7 @@
       </div>
     </header>
     <section class="mx-auto max-w-6xl px-4 py-10">
-      <h1 class="mb-3 text-3xl font-bold md:text-4xl ">Mijn projecten</h1>
+      <h1 class="mb-3 text-3xl font-bold md:text-4xl">Mijn projecten</h1>
       <p class="max-w-2xl text-gray-600 dark:text-gray-400">
         Een overzicht van mijn projecten binnen cybersecurity, systeem en
         netwerkbeheer.
@@ -230,7 +260,11 @@
                 >
                   Python · VsCode
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Python Project</h3>
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
+                  Python Project
+                </h3>
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
                 >
@@ -262,7 +296,9 @@
                 >
                   PowerShell · VsCode
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
                   Scripting Project
                 </h3>
                 <p
@@ -296,7 +332,11 @@
                 >
                   Netwerking · Cisco
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Datacom Project</h3>
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
+                  Datacom Project
+                </h3>
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
                 >
@@ -327,7 +367,9 @@
                 >
                   Applicatie
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
                   Data Link Security
                 </h3>
                 <p
@@ -361,7 +403,9 @@
                 >
                   Netwerking · Cisco
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
                   Routing & Switching
                 </h3>
                 <p
@@ -397,7 +441,11 @@
                   Python · VsCode
                 </p>
 
-                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Python Hart</h3>
+                <h3
+                  class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900"
+                >
+                  Python Hart
+                </h3>
 
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
@@ -429,12 +477,16 @@
             loading="lazy"
             class="h-32 w-32 rounded-full border-4 border-purple-200 object-cover shadow-md dark:border-purple-900"
           />
-          <h2 class="mt-4 text-xl font-bold text-purple-900 dark:text-purple-900">Tala Rabousheh</h2>
+          <h2
+            class="mt-4 text-xl font-bold text-purple-900 dark:text-purple-900"
+          >
+            Tala Rabousheh
+          </h2>
 
           <p
             class="mt-1 text-sm font-medium text-purple-700 dark:text-purple-400"
           >
-            Student Systeem- en Netwerkbeheer
+            IT-studente Systeem- en Netwerkbeheer
           </p>
 
           <p
@@ -452,7 +504,11 @@
         </a>
 
         <section class="border-t border-gray-200 pt-5 dark:border-gray-800">
-          <h2 class="mb-4 text-lg font-bold text-purple-900 dark:text-purple-900">Mijn Skills</h2>
+          <h2
+            class="mb-4 text-lg font-bold text-purple-900 dark:text-purple-900"
+          >
+            Mijn Skills
+          </h2>
 
           <p
             class="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400"
@@ -535,7 +591,7 @@
         >
           <img
             src="assets/images/foto2.webp"
-            alt="Afbeelding bij mijn portfolio"
+            alt="Overzichtsafbeelding bij mijn IT-portfolio"
             width="400"
             height="225"
             loading="lazy"
