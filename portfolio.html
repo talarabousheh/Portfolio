@@ -26,25 +26,22 @@
   <body
     class="min-h-screen bg-gray-50 font-sans text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100"
   >
-    <!--mijn header-->
     <header class="bg-gray-100 text-white">
       <div
         class="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4"
       >
-        <!-- hier staat mijn cybersecurity logo -->
         <a href="index.html" class="flex items-center gap-3">
           <img
-            src="assets/images/logo.png"
+            src="assets/images/logo.webp"
             alt="Logo van Tala Rabousheh"
             class="h-20 w-auto"
           />
         </a>
         <div class="relative ml-auto flex items-center gap-3">
-          <!-- hier begint dark mode -->
           <button
             id="modus-knop"
             type="button"
-            class="rounded-lg p-2 text-white hover:bg-white/10"
+            class="rounded-lg p-2 text-white hover:bg-white-10"
             aria-label="Wissel tussen licht en donker thema"
             aria-pressed="false"
           >
@@ -80,8 +77,6 @@
               />
             </svg>
           </button>
-
-          <!-- dit is een menu voor mobile versie -->
           <input type="checkbox" id="menu-knop" class="peer sr-only" />
           <label
             for="menu-knop"
@@ -101,8 +96,6 @@
 
             <span class="sr-only">Open navigatiemenu</span>
           </label>
-
-          <!--navigatie deel-->
           <nav
             aria-label="Hoofdnavigatie"
             class="absolute right-0 top-full z-50 mt-2 hidden w-64 rounded-lg border border-gray-200 bg-white p-3 shadow-lg peer-checked:block md:static md:mt-0 md:block md:w-auto md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none"
@@ -202,20 +195,16 @@
         </div>
       </div>
     </header>
-    <!-- mijn titel section -->
     <section class="mx-auto max-w-6xl px-4 py-10">
-      <h1 class="mb-3 text-3xl font-bold md:text-4xl">Mijn projecten</h1>
+      <h1 class="mb-3 text-3xl font-bold md:text-4xl ">Mijn projecten</h1>
       <p class="max-w-2xl text-gray-600 dark:text-gray-400">
         Een overzicht van mijn projecten binnen cybersecurity, systeem en
         netwerkbeheer.
       </p>
     </section>
-
-    <!-- projecten en aside container -->
     <div
       class="mx-auto grid max-w-6xl grid-cols-1 items-start gap-6 px-4 pb-12 md:grid-cols-3"
     >
-      <!-- mijn main (mijn projecten)-->
       <main class="min-w-0 md:col-span-2">
         <section
           class="rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-900"
@@ -223,12 +212,11 @@
           <div
             class="grid auto-rows-fr grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3"
           >
-            <!-- Pyhton project-->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/Python.png"
+                src="assets/images/Python.webp"
                 alt="Python slimme woning simulatie"
                 width="600"
                 height="350"
@@ -242,7 +230,7 @@
                 >
                   Python · VsCode
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold">Python Project</h3>
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Python Project</h3>
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
                 >
@@ -257,13 +245,11 @@
                 </a>
               </div>
             </article>
-
-            <!-- scripting project -->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/Scripting.png"
+                src="assets/images/Scripting.webp"
                 alt="PowerShell scripting project"
                 width="600"
                 height="350"
@@ -276,7 +262,7 @@
                 >
                   PowerShell · VsCode
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold">
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
                   Scripting Project
                 </h3>
                 <p
@@ -293,12 +279,11 @@
                 </a>
               </div>
             </article>
-            <!-- Datacom webwiz-->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/Datacom.png"
+                src="assets/images/Datacom.webp"
                 alt="Bedrijfsnetwerk WebWiz"
                 width="600"
                 height="350"
@@ -311,7 +296,7 @@
                 >
                   Netwerking · Cisco
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold">Datacom Project</h3>
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Datacom Project</h3>
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
                 >
@@ -325,13 +310,11 @@
                 </a>
               </div>
             </article>
-
-            <!-- DataLink security (aap) -->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/DataLinkSecurity.png"
+                src="assets/images/DataLinkSecurity.webp"
                 alt="Data Link Security project"
                 width="600"
                 height="350"
@@ -344,7 +327,7 @@
                 >
                   Applicatie
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold">
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
                   Data Link Security
                 </h3>
                 <p
@@ -361,13 +344,11 @@
                 </a>
               </div>
             </article>
-
-            <!-- R&S peoject-->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/R&S.png"
+                src="assets/images/R&S.webp"
                 alt="Routing en switching netwerkconfiguratie"
                 width="600"
                 height="350"
@@ -380,7 +361,7 @@
                 >
                   Netwerking · Cisco
                 </p>
-                <h3 class="mb-3 min-h-14 text-xl font-bold">
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">
                   Routing & Switching
                 </h3>
                 <p
@@ -397,13 +378,11 @@
                 </a>
               </div>
             </article>
-
-            <!-- Pyhton -->
             <article
               class="group flex h-full flex-col overflow-hidden rounded-2xl border border-gray-200 bg-gray-50 transition duration-300 hover:-translate-y-1 hover:shadow-lg dark:border-gray-700 dark:bg-gray-800"
             >
               <img
-                src="assets/images/Hart.png"
+                src="assets/images/Hart.webp"
                 alt="Python Hart programmeerproject"
                 width="600"
                 height="350"
@@ -418,7 +397,7 @@
                   Python · VsCode
                 </p>
 
-                <h3 class="mb-3 min-h-14 text-xl font-bold">Python Hart</h3>
+                <h3 class="mb-3 min-h-14 text-xl font-bold text-purple-900 dark:text-purple-900">Python Hart</h3>
 
                 <p
                   class="mb-5 flex-1 text-sm leading-7 text-gray-600 dark:text-gray-400"
@@ -438,20 +417,19 @@
           </div>
         </section>
       </main>
-      <!-- aside -->
       <aside
         class="flex flex-col gap-5 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-800 dark:bg-gray-900 md:sticky md:top-6"
       >
         <section class="flex flex-col items-center text-center">
           <img
-            src="assets/images/tala.jpg"
+            src="assets/images/tala.webp"
             alt="Portretfoto van Tala Rabousheh"
             width="160"
             height="160"
             loading="lazy"
             class="h-32 w-32 rounded-full border-4 border-purple-200 object-cover shadow-md dark:border-purple-900"
           />
-          <h2 class="mt-4 text-xl font-bold">Tala Rabousheh</h2>
+          <h2 class="mt-4 text-xl font-bold text-purple-900 dark:text-purple-900">Tala Rabousheh</h2>
 
           <p
             class="mt-1 text-sm font-medium text-purple-700 dark:text-purple-400"
@@ -466,8 +444,6 @@
             en systeembeheer.
           </p>
         </section>
-
-        <!-- contact knop -->
         <a
           href="contact.html"
           class="block rounded-xl bg-purple-800 px-5 py-3 text-center text-sm font-semibold text-white transition hover:bg-purple-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-600 dark:bg-purple-700 dark:hover:bg-purple-600"
@@ -476,7 +452,7 @@
         </a>
 
         <section class="border-t border-gray-200 pt-5 dark:border-gray-800">
-          <h2 class="mb-4 text-lg font-bold">Mijn Skills</h2>
+          <h2 class="mb-4 text-lg font-bold text-purple-900 dark:text-purple-900">Mijn Skills</h2>
 
           <p
             class="mb-4 text-sm leading-relaxed text-gray-600 dark:text-gray-400"
@@ -554,12 +530,11 @@
             </span>
           </div>
         </section>
-        <!-- ASIDE foto -->
         <div
           class="overflow-hidden rounded-xl border border-gray-200 dark:border-gray-700"
         >
           <img
-            src="assets/images/foto2.jpg"
+            src="assets/images/foto2.webp"
             alt="Afbeelding bij mijn portfolio"
             width="400"
             height="225"
@@ -569,8 +544,6 @@
         </div>
       </aside>
     </div>
-
-    <!-- mijn footer -->
     <footer
       class="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900"
     >
