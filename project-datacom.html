@@ -1,444 +1,519 @@
 <!doctype html>
 <html lang="nl-BE">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Datacom Project — Tala Rabousheh</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" href="css/tailwind.css">
-    <link rel="stylesheet" href="css/style.css">
-
-    <style type="text/tailwindcss">
-        @custom-variant dark (&:where(.dark, .dark *));
-
-        @layer base {
-            html {
-                color-scheme: light;
-            }
-
-            html.dark {
-                color-scheme: dark;
-            }
+    <meta
+      name="description"
+      content="Bekijk mijn Datacom-project: een netwerkontwerp voor WebWiz met gestructureerde bekabeling, racks, patchpanelen en switches."
+    />
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_BE">
+    <meta property="og:site_name" content="Portfolio — Tala Rabousheh" />
+    <meta property="og:title" content="Datacom Project — WebWiz | Tala Rabousheh">
+    <meta property="og:description" content="Ontdek mijn Datacom-project: het ontwerpen van een gestructureerde netwerkinfrastructuur voor de nieuwe kantoren van WebWiz.">
+    <meta property="og:url" content="https://raboushehtala-portfolio.netlify.app/project-datacom.html">
+    <meta property="og:image" content="https://raboushehtala-portfolio.netlify.app/assets/images/delen-1200x630.jpg">
+    <meta property="og:image:alt" content="Tala Rabousheh — Portfolio van een IT-studente">
+    <meta name="twitter:card" content="summary_large_image">
+     <script type="application/ld+json">
+        {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "name": "Datacom — WebWiz netwerkproject",
+        "description": "Een netwerkontwerp voor de nieuwe kantoren van WebWiz. Het project omvat gestructureerde bekabeling, racks, patchpanelen, switches en een overzichtelijk patchplan.",
+        "url": "https://raboushehtala-portfolio.netlify.app/project-datacom.html",
+        "image": "https://raboushehtala-portfolio.netlify.app/assets/images/delen-1200x630.jpg",
+        "inLanguage": "nl-BE",
+        "author": {
+            "@type": "Person",
+            "name": "Tala Rabousheh",
+            "url": "https://raboushehtala-portfolio.netlify.app/"
         }
+        }
+        </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="canonical"
+      href="https://raboushehtala-portfolio.netlify.app/project-datacom.html"
+    />
+    <link rel="stylesheet" href="css/tailwind.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/input.css" />
+    <link rel="stylesheet" href="assets/fonts/font.css" />
+    <link
+      rel="icon"
+      href="assets/icon/favicon-32x32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link rel="icon" href="assets/icon/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icon/apple-touch-icon.png" />
+    <style type="text/tailwindcss">
+      @custom-variant dark (&:where(.dark, .dark *));
+
+      @layer base {
+        html {
+          color-scheme: light;
+        }
+
+        html.dark {
+          color-scheme: dark;
+        }
+      }
     </style>
 
     <script defer src="js/dark-mode.js"></script>
-</head>
-<body class="min-h-screen bg-gray-50 font-sans text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100">
-
+  </head>
+  <body
+    class="min-h-screen bg-gray-50 font-sans text-gray-900 antialiased dark:bg-gray-950 dark:text-gray-100"
+  >
     <header class="bg-gray-100 text-white dark:bg-gray-900">
-        <div class="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4">
+      <div
+        class="relative mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-4"
+      >
+        <a href="index.html" class="flex items-center gap-3">
+          <img
+            src="assets/images/logo.webp"
+            alt="Logo van Tala Rabousheh"
+            class="h-20 w-auto"
+          />
+        </a>
 
+        <div class="relative ml-auto flex items-center gap-3">
+          <button
+            id="modus-knop"
+            type="button"
+            class="rounded-lg p-2 text-white hover:bg-white/10"
+            aria-label="Wissel tussen licht en donker thema"
+            aria-pressed="false"
+          >
+            <svg
+              id="zon-icoon"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6 hidden"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"
+              />
+            </svg>
 
-            <a href="index.html" class="flex items-center gap-3">
-                <img
-                    src="assets/images/logo.webp"
-                    alt="Logo van Tala Rabousheh"
-                    class="h-20 w-auto"
+            <svg
+              id="maan-icoon"
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75c0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
+              />
+            </svg>
+          </button>
+          <input type="checkbox" id="menu-knop" class="peer sr-only" />
+
+          <label
+            for="menu-knop"
+            class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 14"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              class="h-3.5 w-6 text-hoofd"
+              aria-hidden="true"
+            >
+              <path d="M0 1h24M0 7h24M0 13h24" />
+            </svg>
+
+            <span class="sr-only">Open navigatiemenu</span>
+          </label>
+          <nav
+            aria-label="Hoofdnavigatie"
+            class="absolute right-0 top-full z-50 mt-2 hidden w-64 rounded-lg border border-gray-200 bg-white p-3 shadow-lg peer-checked:block md:static md:mt-0 md:block md:w-auto md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none"
+          >
+            <ul
+              class="flex flex-col text-right md:flex-row md:items-center md:gap-2"
+            >
+              <li>
+                <a
+                  href="index.html"
+                  class="block rounded-lg px-3 py-2 text-gray-700 transition hover:bg-gray-100 hover:text-purple-700 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-purple-400 md:text-white md:hover:bg-white/10 md:hover:text-purple-300"
                 >
-            </a>
+                  Home
+                </a>
+              </li>
 
-            <div class="relative ml-auto flex items-center gap-3">
+              <li>
+                <details class="relative">
+                  <summary
+                    class="cursor-pointer list-none rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 md:bg-white"
+                  >
+                    Portfolio
+                    <span aria-hidden="true">▾</span>
+                  </summary>
 
-                <button
-                    id="modus-knop"
-                    type="button"
-                    class="rounded-lg p-2 text-white hover:bg-white/10"
-                    aria-label="Wissel tussen licht en donker thema"
-                    aria-pressed="false"
+                  <ul
+                    class="absolute right-0 top-full z-50 mt-2 w-56 space-y-2 rounded-xl border border-gray-200 bg-white p-3 text-left shadow-lg dark:border-gray-700 dark:bg-gray-900 md:left-0 md:right-auto"
+                  >
+                    <li>
+                      <a
+                        href="portfolio.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Alle projecten
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-python.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Python Project
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-scripting.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Scripting Project
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-datacom.html"
+                        aria-current="page"
+                        class="block rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 dark:bg-gray-950 dark:text-purple-400"
+                      >
+                        Datacom Project
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-datalinksecurity.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Data Link Security
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-R&S.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Routing & Switching
+                      </a>
+                    </li>
+
+                    <li>
+                      <a
+                        href="project-pythonHeart.html"
+                        class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
+                      >
+                        Python Hart
+                      </a>
+                    </li>
+                  </ul>
+                </details>
+              </li>
+
+              <li>
+                <a
+                  href="contact.html"
+                  class="block rounded-lg px-3 py-2 text-gray-700 transition hover:bg-gray-100 hover:text-purple-700 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-purple-400 md:text-white md:hover:bg-white/10 md:hover:text-purple-300"
                 >
-                    <svg
-                        id="zon-icoon"
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke-width="1.5"
-                        stroke="currentColor"
-                        class="size-6 hidden"
-                    >
-                        <path
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z"
-                        />
-                    </svg>
-
-                    <svg
-                        id="maan-icoon"
-                        xmlns="http://www.w3.org/2000/svg"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke-width="1.5"
-                        stroke="currentColor"
-                        class="size-6"
-                    >
-                        <path
-                            stroke-linecap="round"
-                            stroke-linejoin="round"
-                            d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75c0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"
-                        />
-                    </svg>
-                </button>
-                <input type="checkbox" id="menu-knop" class="peer sr-only">
-
-                <label
-                    for="menu-knop"
-                    class="cursor-pointer rounded-lg border border-gray-300 px-3 py-2 peer-focus-visible:outline-2 md:hidden"
-                >
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        viewBox="0 0 24 14"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        class="h-3.5 w-6 text-hoofd"
-                        aria-hidden="true"
-                    >
-                        <path d="M0 1h24M0 7h24M0 13h24"/>
-                    </svg>
-
-                    <span class="sr-only">Open navigatiemenu</span>
-                </label>
-                <nav
-                    aria-label="Hoofdnavigatie"
-                    class="absolute right-0 top-full z-50 mt-2 hidden w-64 rounded-lg border border-gray-200 bg-white p-3 shadow-lg peer-checked:block md:static md:mt-0 md:block md:w-auto md:ml-0 md:max-w-none md:rounded-none md:border-0 md:bg-transparent md:p-0 md:shadow-none"
-                >
-                    <ul class="flex flex-col text-right md:flex-row md:items-center md:gap-2">
-
-                        <li>
-                            <a
-                                href="index.html"
-                                class="block rounded-lg px-3 py-2 text-gray-700 transition hover:bg-gray-100 hover:text-purple-700 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-purple-400 md:text-white md:hover:bg-white/10 md:hover:text-purple-300"
-                            >
-                                Home
-                            </a>
-                        </li>
-
-                        <li>
-                            <details class="relative">
-                                <summary
-                                    class="cursor-pointer list-none rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 md:bg-white"
-                                >
-                                    Portfolio
-                                    <span aria-hidden="true">▾</span>
-                                </summary>
-
-                                <ul class="absolute right-0 top-full z-50 mt-2 w-56 space-y-2 rounded-xl border border-gray-200 bg-white p-3 text-left shadow-lg dark:border-gray-700 dark:bg-gray-900 md:left-0 md:right-auto">
-
-                                    <li>
-                                        <a
-                                            href="portfolio.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Alle projecten
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-python.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Python Project
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-scripting.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Scripting Project
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-datacom.html"
-                                            aria-current="page"
-                                            class="block rounded-lg bg-gray-900 px-3 py-2 font-semibold text-purple-400 dark:bg-gray-950 dark:text-purple-400"
-                                        >
-                                            Datacom Project
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-datalinksecurity.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Data Link Security
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-R&S.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Routing & Switching
-                                        </a>
-                                    </li>
-
-                                    <li>
-                                        <a
-                                            href="project-pythonHeart.html"
-                                            class="block rounded-lg bg-gray-100 px-3 py-2 text-purple-700 transition hover:bg-gray-900 hover:text-purple-400 dark:bg-gray-700 dark:text-purple-300 dark:hover:bg-gray-600"
-                                        >
-                                            Python Hart
-                                        </a>
-                                    </li>
-
-                                </ul>
-                            </details>
-                        </li>
-
-                        <li>
-                            <a
-                                href="contact.html"
-                                class="block rounded-lg px-3 py-2 text-gray-700 transition hover:bg-gray-100 hover:text-purple-700 dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-purple-400 md:text-white md:hover:bg-white/10 md:hover:text-purple-300"
-                            >
-                                Contact
-                            </a>
-                        </li>
-
-                    </ul>
-                </nav>
-            </div>
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </nav>
         </div>
+      </div>
     </header>
 
-    <div class="mx-auto grid max-w-6xl grid-cols-1 items-start gap-6 px-4 py-10 md:grid-cols-3">
-        <main class="min-w-0 space-y-6 md:col-span-2">
+    <div
+      class="mx-auto grid max-w-6xl grid-cols-1 items-start gap-6 px-4 py-10 md:grid-cols-3"
+    >
+      <main class="min-w-0 space-y-6 md:col-span-2">
+        <section>
+          <h1 class="mb-3 text-3xl font-bold md:text-4xl">Datacom project</h1>
 
-            <section>
-                <h1 class="mb-3 text-3xl font-bold md:text-4xl">
-                    Datacom project
-                </h1>
+          <p class="max-w-3xl leading-relaxed text-gray-600 dark:text-gray-400">
+            Een netwerkproject binnen het vak Datacom en Netwerken, uitgewerkt
+            met WebWiz.
+          </p>
+        </section>
+        <section
+          class="overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-900"
+        >
+          <div
+            tabindex="0"
+            role="region"
+            aria-label="Slideshow met projectafbeeldingen"
+            class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-xl"
+          >
+            <figure id="dia-1" class="w-full shrink-0 snap-center">
+              <img
+                src="assets/images/Datacom.webp"
+                alt="Eerste afbeelding van het Datacom-project"
+                width="1200"
+                height="675"
+                class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
+              />
+            </figure>
 
-                <p class="max-w-3xl leading-relaxed text-gray-600 dark:text-gray-400">
-                    Een netwerkproject binnen het vak Datacom en Netwerken, uitgewerkt met WebWiz.
-                </p>
-            </section>
-            <section class="overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-900">
+            <figure id="dia-2" class="w-full shrink-0 snap-center">
+              <img
+                src="assets/images/datacom-dia1.webp"
+                alt="Tweede afbeelding van het Datacom-project"
+                loading="lazy"
+                width="1200"
+                height="675"
+                class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
+              />
+            </figure>
 
-                <div
-                    tabindex="0"
-                    role="region"
-                    aria-label="Slideshow met projectafbeeldingen"
-                    class="flex snap-x snap-mandatory overflow-x-auto scroll-smooth rounded-xl"
-                >
+            <figure id="dia-3" class="w-full shrink-0 snap-center">
+              <img
+                src="assets/images/datacom-dia2.webp"
+                alt="Derde afbeelding van het Datacom-project"
+                loading="lazy"
+                width="1200"
+                height="675"
+                class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
+              />
+            </figure>
+          </div>
+          <nav
+            aria-label="Kies een projectafbeelding"
+            class="mt-4 flex justify-center gap-3"
+          >
+            <a
+              href="#dia-1"
+              aria-label="Ga naar afbeelding 1"
+              class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
+            >
+              1
+            </a>
 
-                    <figure id="dia-1" class="w-full shrink-0 snap-center">
-                        <img
-                            src="assets/images/Datacom.webp"
-                            alt="Eerste afbeelding van het Datacom-project"
-                            width="1200"
-                            height="675"
-                            class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
-                        >
-                    </figure>
+            <a
+              href="#dia-2"
+              aria-label="Ga naar afbeelding 2"
+              class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
+            >
+              2
+            </a>
 
-                    <figure id="dia-2" class="w-full shrink-0 snap-center">
-                        <img
-                            src="assets/images/datacom-dia1.webp"
-                            alt="Tweede afbeelding van het Datacom-project"
-                            loading="lazy"
-                            width="1200"
-                            height="675"
-                            class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
-                        >
-                    </figure>
+            <a
+              href="#dia-3"
+              aria-label="Ga naar afbeelding 3"
+              class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
+            >
+              3
+            </a>
+          </nav>
+        </section>
+        <section
+          class="space-y-6 rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900"
+        >
+          <div class="border-b border-gray-200 pb-4 dark:border-gray-800">
+            <h2 class="text-2xl font-bold text-purple-900 dark:text-purple-900">
+              Over het project
+            </h2>
 
-                    <figure id="dia-3" class="w-full shrink-0 snap-center">
-                        <img
-                            src="assets/images/datacom-dia2.webp"
-                            alt="Derde afbeelding van het Datacom-project"
-                            loading="lazy"
-                            width="1200"
-                            height="675"
-                            class="mx-auto aspect-video max-h-96 w-full rounded-xl object-contain"
-                        >
-                    </figure>
-
-                </div>
-                <nav aria-label="Kies een projectafbeelding" class="mt-4 flex justify-center gap-3">
-
-                    <a
-                        href="#dia-1"
-                        aria-label="Ga naar afbeelding 1"
-                        class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
-                    >
-                        1
-                    </a>
-
-                    <a
-                        href="#dia-2"
-                        aria-label="Ga naar afbeelding 2"
-                        class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
-                    >
-                        2
-                    </a>
-
-                    <a
-                        href="#dia-3"
-                        aria-label="Ga naar afbeelding 3"
-                        class="flex size-10 items-center justify-center rounded-full bg-purple-100 font-semibold text-purple-800 transition hover:bg-purple-200 dark:bg-purple-950 dark:text-purple-300 dark:hover:bg-purple-900"
-                    >
-                        3
-                    </a>
-
-                </nav>
-            </section>
-            <section class="space-y-6 rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900">
-
-                <div class="border-b border-gray-200 pb-4 dark:border-gray-800">
-                    <h2 class="text-2xl font-bold text-purple-900 dark:text-purple-900">
-                        Over het project
-                    </h2>
-
-                    <p class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                        Datacom en Netwerken – Netwerkontwerp voor WebWiz
-                    </p>
-                </div>
-
-                <div class="space-y-3">
-                    <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
-                        Situatie en Doel van het project
-                    </h3>
-
-                    <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                        Voor dit project kregen we de opdracht om voor het bedrijf WebWiz een volledig netwerkontwerp uit te werken. WebWiz is een groeiend bedrijf dat naar nieuwe kantoren op de vierde verdieping van een kantoorgebouw verhuist. Ons doel was om een betrouwbaar, overzichtelijk en uitbreidbaar netwerk te ontwerpen dat voldoet aan de noden van het bedrijf.
-                        Het bedrijf beschikt over 24 werkplekken, 20 desktops, 10 laptops, 2 on-premises servers en 6 multifunctionele printers (MFP's). Daarnaast wordt op elke werkplek een VoIP-telefoon voorzien. Alle eindapparaten zijn single-homed, wat betekent dat elk toestel één netwerkaansluiting heeft.
-                    </p>
-                </div>
-
-                <div class="space-y-3">
-                    <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
-                        Ontwerp van de netwerkinfrastructuur
-                    </h3>
-
-                    <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                        Bij het ontwerpen van het netwerk hielden we rekening met de principes van gestructureerde bekabeling. We moesten bepalen hoeveel netwerkaansluitingen nodig waren en voldoende ruimte voorzien voor toekomstige uitbreidingen.
-                        Ook de plaatsing en inrichting van de racks, patchpanelen en switches maakten deel uit van het ontwerp. Daarbij hielden we rekening met de beschikbare ruimte, de te overbruggen afstanden en de verbindingen tussen de verschillende netwerkcomponenten.
-                        Een belangrijk aandachtspunt was de beveiliging van de infrastructuur. Eindgebruikers mochten geen fysieke toegang hebben tot de netwerkapparatuur, bekabeling en servers.
-                    </p>
-                </div>
-
-                <div class="space-y-3">
-                    <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
-                        Uitwerking en deliverables
-                    </h3>
-
-                    <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
-                        Voor dit project werkten we verschillende onderdelen uit:
-                        <strong class="text-gray-900 dark:text-gray-100">Aankooplijst:</strong> een overzicht van het benodigde materiaal, met eenheidsprijzen, totaalprijzen en links naar de datasheets. <br>
-                        <strong class="text-gray-900 dark:text-gray-100">Bekabelingsplan:</strong> een netwerkontwerp uitgewerkt in Cisco Packet Tracer, met aandacht voor de verbindingen en kabeltrajecten. <br>
-                        <strong class="text-gray-900 dark:text-gray-100">Rack layout:</strong> een schema van de apparatuur in het rack, inclusief de gebruikte rackunits (U) en de verbindingen tussen actieve netwerkcomponenten. <br>
-                        <strong class="text-gray-900 dark:text-gray-100">Patch plan:</strong> een overzicht van de verbindingen tussen outlets, patchpanelen, switchpoorten en netwerkinterfaces. Ook de vrije poorten werden opgenomen.
-                    </p>
-                </div>
-
-            </section>
-
-        </main>
-        <aside class="flex flex-col gap-5 md:sticky md:top-6">
-            <section class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900">
-
-                <h2 class="mb-4 border-b border-gray-200 pb-3 text-xl font-bold text-purple-900 dark:text-purple-900">
-                    Projectdetails
-                </h2>
-
-                <ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
-
-                    <li>
-                        <p class="font-semibold text-gray-900 dark:text-gray-100">
-                            School
-                        </p>
-                        <p class="mt-1">
-                            AP Hogeschool
-                        </p>
-                    </li>
-
-                    <li>
-                        <p class="font-semibold text-gray-900 dark:text-gray-100">
-                            Jaar
-                        </p>
-                        <p class="mt-1">
-                            2026
-                        </p>
-                    </li>
-
-                    <li>
-                        <p class="font-semibold text-gray-900 dark:text-gray-100">
-                            Projecttype
-                        </p>
-                        <p class="mt-1">
-                            Datacom en Netwerken
-                        </p>
-                    </li>
-
-                    <li>
-                        <p class="font-semibold text-gray-900 dark:text-gray-100">
-                            Tool
-                        </p>
-                        <p class="mt-1">
-                            Cisco
-                        </p>
-                    </li>
-
-                </ul>
-            </section>
-            <section class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900">
-
-                <h2 class="mb-4 text-xl font-bold text-purple-900 dark:text-purple-900">
-                    Technologieën
-                </h2>
-
-                <div class="flex flex-wrap gap-2">
-
-                    <span class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300">
-                        Datacom
-                    </span>
-
-                    <span class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300">
-                        Netwerken
-                    </span>
-
-                    <span class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300">
-                        WebWiz
-                    </span>
-
-                </div>
-            </section>
-            <section class="overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-900">
-
-                <img
-                    src="assets/images/foto3.webp"
-                    alt="Extra afbeelding bij het Datacom-project"
-                    width="400"
-                    height="300"
-                    loading="lazy"
-                    class="block max-h-56 w-full rounded-xl object-cover"
-                >
-
-                <a
-                    href="portfolio.html"
-                    class="mt-5 inline-block text-sm font-semibold text-purple-700 hover:underline dark:text-purple-400"
-                >
-                    ← Terug naar alle projecten
-                </a>
-            </section>
-
-        </aside>
-    </div>
-    <footer class="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900">
-        <div class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-gray-600 dark:text-gray-400 md:flex-row md:items-center md:justify-between">
-            <p>
-                &copy; 2026 Tala Rabousheh.
+            <p
+              class="mt-2 text-sm leading-relaxed text-gray-600 dark:text-gray-400"
+            >
+              Datacom en Netwerken – Netwerkontwerp voor WebWiz
             </p>
-        </div>
-    </footer>
+          </div>
 
-</body>
+          <div class="space-y-3">
+            <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
+              Situatie en Doel van het project
+            </h3>
+
+            <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+              Voor dit project kregen we de opdracht om voor het bedrijf WebWiz
+              een volledig netwerkontwerp uit te werken. WebWiz is een groeiend
+              bedrijf dat naar nieuwe kantoren op de vierde verdieping van een
+              kantoorgebouw verhuist. Ons doel was om een betrouwbaar,
+              overzichtelijk en uitbreidbaar netwerk te ontwerpen dat voldoet
+              aan de noden van het bedrijf. Het bedrijf beschikt over 24
+              werkplekken, 20 desktops, 10 laptops, 2 on-premises servers en 6
+              multifunctionele printers (MFP's). Daarnaast wordt op elke
+              werkplek een VoIP-telefoon voorzien. Alle eindapparaten zijn
+              single-homed, wat betekent dat elk toestel één netwerkaansluiting
+              heeft.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
+              Ontwerp van de netwerkinfrastructuur
+            </h3>
+
+            <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+              Bij het ontwerpen van het netwerk hielden we rekening met de
+              principes van gestructureerde bekabeling. We moesten bepalen
+              hoeveel netwerkaansluitingen nodig waren en voldoende ruimte
+              voorzien voor toekomstige uitbreidingen. Ook de plaatsing en
+              inrichting van de racks, patchpanelen en switches maakten deel uit
+              van het ontwerp. Daarbij hielden we rekening met de beschikbare
+              ruimte, de te overbruggen afstanden en de verbindingen tussen de
+              verschillende netwerkcomponenten. Een belangrijk aandachtspunt was
+              de beveiliging van de infrastructuur. Eindgebruikers mochten geen
+              fysieke toegang hebben tot de netwerkapparatuur, bekabeling en
+              servers.
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <h3 class="text-lg font-bold text-purple-900 dark:text-purple-900">
+              Uitwerking en deliverables
+            </h3>
+
+            <p class="text-sm leading-relaxed text-gray-600 dark:text-gray-400">
+              Voor dit project werkten we verschillende onderdelen uit:
+              <strong class="text-gray-900 dark:text-gray-100"
+                >Aankooplijst:</strong
+              >
+              een overzicht van het benodigde materiaal, met eenheidsprijzen,
+              totaalprijzen en links naar de datasheets. <br />
+              <strong class="text-gray-900 dark:text-gray-100"
+                >Bekabelingsplan:</strong
+              >
+              een netwerkontwerp uitgewerkt in Cisco Packet Tracer, met aandacht
+              voor de verbindingen en kabeltrajecten. <br />
+              <strong class="text-gray-900 dark:text-gray-100"
+                >Rack layout:</strong
+              >
+              een schema van de apparatuur in het rack, inclusief de gebruikte
+              rackunits (U) en de verbindingen tussen actieve
+              netwerkcomponenten. <br />
+              <strong class="text-gray-900 dark:text-gray-100"
+                >Patch plan:</strong
+              >
+              een overzicht van de verbindingen tussen outlets, patchpanelen,
+              switchpoorten en netwerkinterfaces. Ook de vrije poorten werden
+              opgenomen.
+            </p>
+          </div>
+        </section>
+      </main>
+      <aside class="flex flex-col gap-5 md:sticky md:top-6">
+        <section
+          class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900"
+        >
+          <h2
+            class="mb-4 border-b border-gray-200 pb-3 text-xl font-bold text-purple-900 dark:text-purple-900"
+          >
+            Projectdetails
+          </h2>
+
+          <ul class="space-y-4 text-sm text-gray-600 dark:text-gray-400">
+            <li>
+              <p class="font-semibold text-gray-900 dark:text-gray-100">
+                School
+              </p>
+              <p class="mt-1">AP Hogeschool</p>
+            </li>
+
+            <li>
+              <p class="font-semibold text-gray-900 dark:text-gray-100">Jaar</p>
+              <p class="mt-1">2026</p>
+            </li>
+
+            <li>
+              <p class="font-semibold text-gray-900 dark:text-gray-100">
+                Projecttype
+              </p>
+              <p class="mt-1">Datacom en Netwerken</p>
+            </li>
+
+            <li>
+              <p class="font-semibold text-gray-900 dark:text-gray-100">Tool</p>
+              <p class="mt-1">Cisco</p>
+            </li>
+          </ul>
+        </section>
+        <section
+          class="rounded-2xl border border-gray-200 bg-white p-6 dark:border-gray-800 dark:bg-gray-900"
+        >
+          <h2
+            class="mb-4 text-xl font-bold text-purple-900 dark:text-purple-900"
+          >
+            Technologieën
+          </h2>
+
+          <div class="flex flex-wrap gap-2">
+            <span
+              class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300"
+            >
+              Datacom
+            </span>
+
+            <span
+              class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300"
+            >
+              Netwerken
+            </span>
+
+            <span
+              class="rounded-full bg-purple-100 px-3 py-2 text-xs font-semibold text-purple-800 dark:bg-purple-950 dark:text-purple-300"
+            >
+              WebWiz
+            </span>
+          </div>
+        </section>
+        <section
+          class="overflow-hidden rounded-2xl border border-gray-200 bg-white p-4 dark:border-gray-800 dark:bg-gray-900"
+        >
+          <img
+            src="assets/images/foto3.webp"
+            alt="Extra afbeelding bij het Datacom-project"
+            width="400"
+            height="300"
+            loading="lazy"
+            class="block max-h-56 w-full rounded-xl object-cover"
+          />
+
+          <a
+            href="portfolio.html"
+            class="mt-5 inline-block text-sm font-semibold text-purple-700 hover:underline dark:text-purple-400"
+          >
+            ← Terug naar alle projecten
+          </a>
+        </section>
+      </aside>
+    </div>
+    <footer
+      class="border-t border-gray-200 bg-white dark:border-gray-800 dark:bg-gray-900"
+    >
+      <div
+        class="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-6 text-sm text-gray-600 dark:text-gray-400 md:flex-row md:items-center md:justify-between"
+      >
+        <p>&copy; 2026 Tala Rabousheh.</p>
+      </div>
+    </footer>
+  </body>
 </html>
